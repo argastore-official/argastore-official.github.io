@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arga Store Official - Pulsa, Paket Data & Aneka Barang</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f8; color: #333; }
+    header { background-color: #16a34a; color: white; text-align: center; padding: 24px 16px; }
+    .logo { width: 85px; height: 85px; border-radius: 50%; object-fit: cover; border: 3px solid white; margin-bottom: 10px; background-color: white; }
+    header h1 { margin: 0; font-size: 24px; letter-spacing: 0.5px; }
+    header p { margin: 8px 0 0; font-size: 14px; opacity: 0.95; }
+    .container { max-width: 850px; margin: 20px auto; padding: 0 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: white; border-radius: 10px; padding: 18px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); text-align: center; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-kosong { background: #f8fafc; border: 2px dashed #cbd5e1; border-radius: 10px; padding: 24px 18px; text-align: center; color: #64748b; display: flex; flex-direction: column; justify-content: center; min-height: 220px; }
+    .produk-img { width: 100%; height: 170px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; background-color: #e2e8f0; }
+    .badge { display: inline-block; background-color: #dcfce7; color: #15803d; font-size: 12px; font-weight: bold; padding: 4px 10px; border-radius: 20px; margin-bottom: 8px; }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .deskripsi { font-size: 13px; color: #64748b; margin-bottom: 12px; line-height: 1.4; }
+    .harga { color: #16a34a; font-weight: bold; font-size: 16px; margin-bottom: 14px; }
+    .btn-group { display: flex; flex-direction: column; gap: 8px; }
+    .btn-wa { display: block; background-color: #25d366; color: white; text-decoration: none; padding: 10px 12px; border-radius: 6px; font-weight: bold; font-size: 14px; }
+    .btn-wa2 { display: block; background-color: #128c7e; color: white; text-decoration: none; padding: 10px 12px; border-radius: 6px; font-weight: bold; font-size: 14px; }
+    footer { text-align: center; padding: 20px; font-size: 12px; color: #64748b; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="logo.jpg" alt="Logo Arga Store Official" onerror="this.style.display='none'">
+    <h1>ARGA STORE OFFICIAL</h1>
+    <p>Pusat Pulsa All Operator, Paket Data Internet & Aneka Barang</p>
+  </header>
+
+  <div class="container">
+    <!-- KOLOM 1: PULSA & PAKET DATA (TERISI) -->
+    <div class="card">
+      <div>
+        <img class="produk-img" src="promo.jpg" alt="Promo Pulsa dan Paket Data" onerror="this.style.display='none'">
+        <span class="badge">PROMO HEMAT & CEPAT</span>
+        <h3>Pulsa & Paket Data All Operator</h3>
+        <div class="deskripsi">Telkomsel, Indosat, XL, Axis, Tri, Smartfren. Tersedia paket harian, mingguan & bulanan siap masuk hitungan detik.</div>
+        <div class="harga">Mulai Rp 6.500</div>
+      </div>
+      <div class="btn-group">
+        <a class="btn-wa" href="https://wa.me" target="_blank">Pesan via WhatsApp 1</a>
+        <a class="btn-wa2" href="https://wa.me" target="_blank">Pesan via WhatsApp 2</a>
+      </div>
+    </div>
+
+    <!-- KOLOM 2: SLOT BARANG (KOSONG UNTUK NANTI) -->
+    <div class="card-kosong">
+      <h3>Slot Barang 1</h3>
+      <p>Segera hadir! Area ini disiapkan untuk produk barang terbaru dari Arga Store Official.</p>
+    </div>
+
+    <!-- KOLOM 3: SLOT BARANG (KOSONG UNTUK NANTI) -->
+    <div class="card-kosong">
+      <h3>Slot Barang 2</h3>
+      <p>Segera hadir! Area ini disiapkan untuk produk barang terbaru dari Arga Store Official.</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Arga Store Official. Transaksi Aman, Cepat & Terpercaya.
+  </footer>
+
+</body>
+</html>
