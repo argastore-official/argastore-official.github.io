@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arga Store Official</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+    .container {
+      max-width: 800px;
+      margin: 25px auto;
+      padding: 0 15px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: #1e3c72;
+    }
+    .card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 350px;
+      margin: 0 auto;
+    }
+    .btn {
+      display: block;
+      padding: 14px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      color: #fff;
+      transition: opacity 0.2s;
+    }
+    .btn:active {
+      opacity: 0.8;
+    }
+    .btn-wa {
+      background-color: #25D366;
+    }
+    .btn-wa-2 {
+      background-color: #128C7E;
+    }
+    .btn-fb {
+      background-color: #1877F2;
+    }
+    .produk-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+      text-align: left;
+    }
+    .produk-item {
+      border: 1px solid #e1e4e8;
+      border-radius: 10px;
+      padding: 15px;
+      background: #fafafa;
+    }
+    .produk-item h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+      color: #222;
+    }
+    .produk-item p {
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    .produk-item .btn {
+      padding: 10px;
+      font-size: 13px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Arga Store Official</h1>
+    <p>Belanja Mudah, Aman, dan Terpercaya Langsung via WhatsApp</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Bagian Katalog Produk -->
+    <div class="card">
+      <h2>Katalog Produk Pilihan</h2>
+      <p>Pilih produk di bawah ini untuk langsung memesan melalui WhatsApp admin kami.</p>
+      
+      <div class="produk-grid">
+        <div class="produk-item">
+          <h3>Produk Unggulan 1</h3>
+          <p>Deskripsi singkat produk pertama Anda. Kualitas terjamin dan siap kirim.</p>
+          <a href="https://wa.me" class="btn btn-wa" target="_blank">Pesan via WhatsApp</a>
+        </div>
+
+        <div class="produk-item">
+          <h3>Produk Unggulan 2</h3>
+          <p>Deskripsi singkat produk kedua Anda. Harga terjangkau dan bergaransi.</p>
+          <a href="https://wa.me" class="btn btn-wa" target="_blank">Pesan via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bagian Kontak & Media Sosial -->
+    <div class="card">
+      <h2>Hubungi Admin & Ikuti Kami</h2>
+      <p>Klik tombol di bawah ini untuk chat langsung atau mengunjungi halaman Facebook resmi kami:</p>
+      
+      <div class="btn-group">
+        <a href="https://wa.me" class="btn btn-wa" target="_blank">
+          Chat WhatsApp Admin 1
+        </a>
+
+        <a href="https://wa.me" class="btn btn-wa-2" target="_blank">
+          Chat WhatsApp Admin 2
+        </a>
+
+        <a href="https://facebook.com" class="btn btn-fb" target="_blank">
+          Kunjungi Facebook Page
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Arga Store Official. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>
