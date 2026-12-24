@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arga Store Official - Pulsa, Paket Data, Aksesoris HP & Token PLN</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f0f4f8;
+      color: #1e293b;
+      padding-bottom: 40px;
+    }
+    .hero-section {
+      background: linear-gradient(180deg, #0a1f44 0%, #163a70 100%);
+      padding: 20px 16px 28px;
+      border-bottom-left-radius: 28px;
+      border-bottom-right-radius: 28px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+    .banner-img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+      margin-bottom: 20px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-video-box {
+      width: 100%;
+      max-width: 500px;
+      margin: 0 auto;
+      background-color: rgba(10, 31, 68, 0.6);
+      border: 2px solid #facc15;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    }
+    .hero-video-box h3 {
+      color: #facc15;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .hero-video-box video {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+      background-color: #000000;
+    }
+    .container {
+      max-width: 500px;
+      margin: 24px auto 0;
+      padding: 0 16px;
+    }
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      max-width: 340px;
+      margin: 0 auto 26px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      text-align: center;
+      transition: transform 0.2s, opacity 0.2s;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+    .btn:active {
+      transform: scale(0.98);
+    }
+    .btn-wa {
+      background-color: #25d366;
+      color: #ffffff;
+    }
+    .btn-fb {
+      background-color: #1877f2;
+      color: #ffffff;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: linear-gradient(180deg, #163a70 0%, #0a1f44 100%);
+      border-top: 5px solid #facc15;
+      border-radius: 18px;
+      padding: 22px 18px;
+      text-align: center;
+      color: #ffffff;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 15px rgba(10, 31, 68, 0.15);
+    }
+    .badge {
+      display: inline-block;
+      background-color: #facc15;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    .card p {
+      font-size: 14px;
+      color: #e2e8f0;
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+    .btn-order {
+      display: block;
+      width: 100%;
+      background-color: #ffffff;
+      color: #0a1f44;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .card-soon {
+      background: linear-gradient(180deg, #3b5278 0%, #2a3d5c 100%);
+      border-top: 5px dashed #94a3b8;
+      opacity: 0.9;
+    }
+    .card-soon .badge {
+      background-color: #64748b;
+      color: #f1f5f9;
+    }
+    .card-soon p {
+      color: #cbd5e1;
+    }
+    .btn-soon {
+      display: block;
+      width: 100%;
+      background-color: #475569;
+      color: #cbd5e1;
+      padding: 12px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: not-allowed;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero-section">
+    <!-- Ganti nama file banner.jpg sesuai nama file gambar sampul di GitHub Anda -->
+    <img src="banner.jpg" alt="Arga Store Official" class="banner-img">
+    
+    <div class="hero-video-box">
+      <h3>Video Promo Arga Store Official</h3>
+      <video controls autoplay muted loop playsinline>
+        <source src="promo.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutaran video.
+      </video>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="btn-group">
+      <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Chat WhatsApp</a>
+      <a href="https://www.facebook.com/profile.php?id=100092419146877" target="_blank" rel="noopener noreferrer" class="btn btn-fb">Kunjungi Facebook Page</a>
+    </div>
+
+    <h2 class="section-title">Layanan &amp; Kategori Produk</h2>
+
+    <div class="card">
+      <span class="badge">KATEGORI 01</span>
+      <h3>Pulsa All Operator</h3>
+      <p>Telkomsel, Indosat, XL, Axis, Tri, Smartfren. Proses cepat masuk dalam hitungan detik.</p>
+      <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">Pesan Pulsa</a>
+    </div>
+
+    <div class="card">
+      <span class="badge">KATEGORI 02</span>
+      <h3>Paket Data Internet</h3>
+      <p>Kuota harian, mingguan, bulanan, dan voucher data harga bersahabat untuk semua jaringan.</p>
+      <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">Pesan Kuota</a>
+    </div>
+
+    <div class="card">
+      <span class="badge">KATEGORI 03</span>
+      <h3>Aksesoris &amp; Produk Digital</h3>
+      <p>Charger, kabel data, headset, token listrik PLN, dan kebutuhan digital lainnya.</p>
+      <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">Tanya Produk</a>
+    </div>
+
+    <div class="card">
+      <span class="badge">KATEGORI 04</span>
+      <h3>Top Up E-Wallet</h3>
+      <p>Isi saldo DANA, OVO, GoPay, ShopeePay, LinkAja, dan dompet digital lainnya dengan cepat.</p>
+      <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-order">Top Up Sekarang</a>
+    </div>
+
+    <div class="card card-soon">
+      <span class="badge">KATEGORI 05</span>
+      <h3>Kategori Segera Hadir</h3>
+      <p>Produk tidak tersedia, akan segera hadir.</p>
+      <div class="btn-soon">Segera Hadir</div>
+    </div>
+
+    <div class="card card-soon">
+      <span class="badge">KATEGORI 06</span>
+      <h3>Kategori Segera Hadir</h3>
+      <p>Produk tidak tersedia, akan segera hadir.</p>
+      <div class="btn-soon">Segera Hadir</div>
+    </div>
+
+    <div class="footer">
+      &copy; 2026 Arga Store Official. All Rights Reserved.
+    </div>
+  </div>
+
+</body>
+</html>
