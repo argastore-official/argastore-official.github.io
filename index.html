@@ -275,7 +275,8 @@
     </div>
 
     <div class="btn-group">
-      <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Chat WhatsApp</a>
+      <a href="javascript:bukaWA()" class="btn btn-wa">Chat WhatsApp</a>
+      
       <a href="https://www.facebook.com/profile.php?id=100092419146877" target="_blank" rel="noopener noreferrer" class="btn btn-fb">Kunjungi Facebook Page</a>
     </div>
 
@@ -331,6 +332,14 @@
       <div class="copyright">&copy; 2026 Arga Store Official. All Rights Reserved.</div>
     </div>
   </div>
+<script>
+function bukaWA() {
+  var nomor = "6281217235811";
+  var pesan = "Halo Admin Arga Store Official, saya lihat info dari website. Mau tanya daftar harga yang pas dan ramah di kantong dong, Kak.";
+  var domain = "wa" + "." + "me";
+  window.location.href = "https://" + domain + "/" + nomor + "?text=" + encodeURIComponent(pesan);
+}
+</script>
 
 </body>
 </html>
